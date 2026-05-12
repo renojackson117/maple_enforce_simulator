@@ -1,0 +1,13 @@
+{
+  "$GMScript":"",
+  "%Name":"simulate_tree",
+  "isCompatibility":false,
+  "isDnD":false,
+  "name":"simulate_tree",
+  "parent":{
+    "name":"Scripts",
+    "path":"folders/Scripts.yy",
+  },
+  "resourceType":"GMScript",
+  "resourceVersion":"2.0",
+}
